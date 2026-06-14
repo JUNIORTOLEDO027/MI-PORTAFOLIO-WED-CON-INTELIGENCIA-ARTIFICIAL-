@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt;JUNIOR TOLEDO /&gt;</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .neon-cyan {
+            text-shadow: 0 0 15px #22d3ee, 0 0 30px #22d3ee;
+        }
+        .card {
+            transition: all 0.4s ease;
+        }
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 0 30px rgba(34, 211, 238, 0.6);
+        }
+        .matrix-canvas {
+            opacity: 0.2;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-slate-100" data-theme="dark">
+
+    <!-- MATRIX BACKGROUND -->
+    <canvas id="matrix" class="matrix-canvas fixed inset-0 z-[-1] pointer-events-none"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-lg border-b border-cyan-500/30 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter neon-cyan">&lt;JUNIOR TOLEDO /&gt;</div>
+            <div class="flex gap-8 text-sm font-medium">
+                <a href="#sobre-mi" class="hover:text-cyan-400 transition">Sobre Mí</a>
+                <a href="#stack" class="hover:text-cyan-400 transition">Stack</a>
+                <a href="#proyectos" class="hover:text-cyan-400 transition">Proyectos</a>
+                <a href="#experiencia" class="hover:text-cyan-400 transition">Experiencia</a>
+            </div>
+            <button id="theme-toggle" class="text-2xl p-2 hover:bg-white/10 rounded-full transition">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="sobre-mi" class="min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-block px-5 py-2 bg-emerald-500/10 border border-emerald-500 rounded-full text-emerald-400 text-sm mb-6">SYS::ACTIVE::PORTMAN_V2</span>
+                <h1 class="text-6xl md:text-7xl font-bold leading-tight neon-cyan">Hola, mi nombre es<br>Junior Toledo</h1>
+                <p class="text-2xl text-slate-300 mt-4">Ingeniero de Sistemas | Programador Web | Especialista en Ciberseguridad</p>
+                <p class="mt-6 text-lg text-slate-400 max-w-lg">Desarrollo aplicaciones web robustas, rápidas y seguras con enfoque en ciberseguridad y buenas prácticas.</p>
+                
+                <div class="mt-8 flex gap-4">
+                    <a href="#contacto" class="px-8 py-4 bg-cyan-500 hover:bg-cyan-400 text-black font-semibold rounded-2xl flex items-center gap-3">Contáctame</a>
+                    <a href="#proyectos" class="px-8 py-4 border border-cyan-400 hover:bg-cyan-500/10 rounded-2xl">Ver Proyectos</a>
+                </div>
+            </div>
+            
+            <!-- FOTO HERO -->
+            <div class="flex justify-center">
+                <img src="DBRFx.jpg" 
+                     alt="Junior Toledo" 
+                     class="w-80 h-80 md:w-96 md:h-96 object-cover rounded-3xl border-4 border-cyan-400 shadow-2xl shadow-cyan-500/50">
+            </div>
+        </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="py-20 bg-black/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4 neon-cyan">🛠️ Stack Tecnológico</h2>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="card bg-slate-900 border border-cyan-500/30 p-8 rounded-3xl">
+                    <h3 class="text-xl font-semibold mb-6">Frontend</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between"><span>React / Vite</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>Tailwind CSS</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>JavaScript ES6+</span><span class="text-emerald-400">ACTIVE</span></div>
+                    </div>
+                </div>
+                <div class="card bg-slate-900 border border-purple-500/30 p-8 rounded-3xl">
+                    <h3 class="text-xl font-semibold mb-6">Backend &amp; Datos</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between"><span>Node.js / Express</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>Python / Django</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>SQL Server</span><span class="text-emerald-400">ACTIVE</span></div>
+                    </div>
+                </div>
+                <div class="card bg-slate-900 border border-emerald-500/30 p-8 rounded-3xl">
+                    <h3 class="text-xl font-semibold mb-6">Ciberseguridad</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between"><span>Pentesting</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>OWASP Top 10</span><span class="text-emerald-400">ACTIVE</span></div>
+                        <div class="flex justify-between"><span>Hardening</span><span class="text-emerald-400">ACTIVE</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS DESTACADOS -->
+    <section id="proyectos" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">🚀 Proyectos Destacados</h2>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="card bg-slate-900 border border-white/10 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/1015/600/340" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <span class="text-cyan-400 text-xs">WEB</span>
+                        <h3 class="font-semibold text-xl mt-3">Portal Web Corporativo Fortificado</h3>
+                        <p class="text-slate-400 text-sm mt-2">Defensas contra SQL Injection, XSS y autenticación segura.</p>
+                    </div>
+                </div>
+                <div class="card bg-slate-900 border border-white/10 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/201/600/340" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <span class="text-cyan-400 text-xs">APP</span>
+                        <h3 class="font-semibold text-xl mt-3">Plataforma Educativa Interactiva</h3>
+                        <p class="text-slate-400 text-sm mt-2">Sistema de gestión académica con dashboards en tiempo real.</p>
+                    </div>
+                </div>
+                <div class="card bg-slate-900 border border-white/10 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/237/600/340" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <span class="text-cyan-400 text-xs">SEGURIDAD</span>
+                        <h3 class="font-semibold text-xl mt-3">Cyber Shield Security Workspace</h3>
+                        <p class="text-slate-400 text-sm mt-2">Herramienta de análisis de vulnerabilidades y logs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA LABORAL -->
+    <section id="experiencia" class="py-20 bg-black/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">💼 Experiencia Laboral</h2>
+            <div class="max-w-4xl mx-auto space-y-10">
+                <div class="bg-slate-900 border-l-4 border-cyan-400 pl-8 py-8 rounded-r-3xl card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Especialista en Ciberseguridad Senior & Auditor TI</h3>
+                            <p class="text-emerald-400">2022 - Presente</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-slate-300">Líder de auditorías de vulnerabilidad, hardening de servidores y respuesta a incidentes de seguridad.</p>
+                </div>
+                <div class="bg-slate-900 border-l-4 border-purple-400 pl-8 py-8 rounded-r-3xl card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-semibold">Programador Web Full Stack & DevSecOps</h3>
+                            <p class="text-emerald-400">2020 - 2022</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-slate-300">Desarrollo de aplicaciones escalables con énfasis en seguridad y rendimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // === MATRIX RAIN ===
+        const canvas = document.getElementById('matrix');
+        const ctx = canvas.getContext('2d');
+        
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        const chars = "01アイウエオ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        let drops = Array(Math.floor(canvas.width / 16)).fill(1);
+
+        function draw() {
+            ctx.fillStyle = 'rgba(10, 10, 10, 0.08)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#22c55e';
+            ctx.font = '16px monospace';
+            
+            for (let i = 0; i < drops.length; i++) {
+                const text = chars[Math.floor(Math.random() * chars.length)];
+                ctx.fillText(text, i * 16, drops[i] * 16);
+                if (drops[i] * 16 > canvas.height && Math.random() > 0.975) drops[i] = 0;
+                drops[i]++;
+            }
+        }
+        setInterval(draw, 35);
+
+        // === THEME TOGGLE (FUNCIONANDO) ===
+        const toggle = document.getElementById('theme-toggle');
+        toggle.addEventListener('click', () => {
+            if (document.body.getAttribute('data-theme') === 'dark') {
+                document.body.setAttribute('data-theme', 'light');
+                document.documentElement.style.setProperty('--tw-bg-opacity', '1');
+                document.body.style.backgroundColor = '#f8fafc';
+                document.body.style.color = '#0f172a';
+                toggle.innerHTML = '<i class="fas fa-moon"></i>';
+            } else {
+                document.body.setAttribute('data-theme', 'dark');
+                document.body.style.backgroundColor = '#0a0a0a';
+                document.body.style.color = '#f1f5f9';
+                toggle.innerHTML = '<i class="fas fa-sun"></i>';
+            }
+        });
+    </script>
+</body>
+</html>

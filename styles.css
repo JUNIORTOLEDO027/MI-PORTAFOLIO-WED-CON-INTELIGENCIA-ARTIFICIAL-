@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.neon-cyan {
+    text-shadow: 0 0 15px #22d3ee, 0 0 30px #22d3ee;
+}
+
+.card {
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.5);
+}
+
+/* Dark/Light Mode */
+[data-theme="light"] {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+}
+
+[data-theme="light"] .neon-cyan {
+    text-shadow: 0 0 15px #0369a1, 0 0 30px #0369a1;
+}
